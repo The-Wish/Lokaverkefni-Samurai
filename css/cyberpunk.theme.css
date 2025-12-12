@@ -1,0 +1,48 @@
+:root,
+:host {
+    --pico-color-magenta-950: #180007;
+    --pico-color-magenta-900: #25000b;
+    --pico-color-magenta-850: #340010;
+    --pico-color-magenta-800: #4c0017;
+    --pico-color-magenta-750: #62001e;
+    --pico-color-magenta-700: #7a0025;
+    --pico-color-magenta-650: #92002d;
+    --pico-color-magenta-600: #9a002f;
+    --pico-color-magenta-550: #a80033;
+    --pico-color-magenta-500: #c5003c;
+    --pico-color-magenta-450: #cc2055;
+    --pico-color-magenta-400: #cf2d5f;
+    --pico-color-magenta-350: #d44370;
+    --pico-color-magenta-300: #db6187;
+    --pico-color-magenta-250: #de6f92;
+    --pico-color-magenta-200: #e384a1;
+    --pico-color-magenta-150: #eaa1b7;
+    --pico-color-magenta-100: #f1c1d0;
+    --pico-color-magenta-50: #f8dfe7;
+    --pico-color-magenta: #c5003c;
+}
+
+@media only screen and (prefers-color-scheme: dark) {
+    :root {
+    --pico-color-magenta-950: #180007;
+    --pico-color-magenta-900: #25000b;
+    --pico-color-magenta-850: #340010;
+    --pico-color-magenta-800: #4c0017;
+    --pico-color-magenta-750: #62001e;
+    --pico-color-magenta-700: #7a0025;
+    --pico-color-magenta-650: #92002d;
+    --pico-color-magenta-600: #9a002f;
+    --pico-color-magenta-550: #a80033;
+    --pico-color-magenta-500: #c5003c;
+    --pico-color-magenta-450: #cc2055;
+    --pico-color-magenta-400: #cf2d5f;
+    --pico-color-magenta-350: #d44370;
+    --pico-color-magenta-300: #db6187;
+    --pico-color-magenta-250: #de6f92;
+    --pico-color-magenta-200: #e384a1;
+    --pico-color-magenta-150: #eaa1b7;
+    --pico-color-magenta-100: #f1c1d0;
+    --pico-color-magenta-50: #f8dfe7;
+    --pico-color-magenta: #c5003c;
+    }
+}

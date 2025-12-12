@@ -1,0 +1,86 @@
+.adstod-takki {
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+    padding: 5px 10px;
+    z-index: 1000;
+    font-size: 0.8rem;
+}
+
+.adstod-takki:hover {
+    animation: heartBeat 2s;
+}
+
+#adstod {
+    display: none;
+}
+
+/* Toggle dæmið */
+#adstod:checked ~ .adstod-modal {
+    top: 1rem;
+    transition: all .2s;
+}
+
+.adstod-menu {
+    display: flex;
+    flex-flow: column;
+    margin: 0;
+    padding-bottom: 0.5rem;
+    position: fixed;
+    bottom: 3rem;
+    right: 1rem;
+    z-index: 1000;
+    background-color: var(--topnav-primary-background);
+    animation: all .3s ease;
+    max-width: 15rem;
+}
+
+.adstod-menu header {
+    margin-bottom: 0;
+    padding-bottom: 0.3rem;
+    padding-top: 0.4rem;
+}
+
+.adstod-menu header p {
+    margin: 0;
+}
+
+.adstod-form label {
+    margin: 0.4rem;
+    font-size: 0.8rem;
+}
+
+.adstod-form textarea {
+    min-height: 3.5rem;
+    resize: none;
+    font-size: 0.85rem;
+}
+
+.adstod-form input {
+    height: 2rem;
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+.adstod-form footer {
+    padding-top: 0.4rem;
+}
+
+.adstod-form footer input {
+    padding: 0.4rem;
+    font-size: 0.9rem;
+}
+
+/* Losa við blur þegar aðstoð glugginn er opinn */
+
+dialog#modal2,
+dialog#modal2::backdrop {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    background: none !important;
+}
+
+dialog#modal2 > article.adstod-menu,
+dialog#modal2 .adstod-menu {
+    background-color: var(--topnav-primary-background);
+}

@@ -1,0 +1,11 @@
+.send-form:hover {
+    animation: pulse 1s;
+}
+
+#raffle:checked {
+    animation: bounce 1s;
+}
+
+article {
+    padding: 2rem;
+}

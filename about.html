@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samurai</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/pico.cyberpunk.css">
+    <link rel="stylesheet" href="css/cyberpunk.theme.css">
+    <link rel="stylesheet" href="css/topnav.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/adstod.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+    <nav class="container topnav">
+        <!-- Why is the text for this suddenly smaller... -->
+        <section id="top" class="title">
+            <h1><a href="index.html"><span class="icon-samurai-logo-no_text"></span>Samurai</a></h1>
+        </section>
+        <input type="checkbox" id="toggle">
+        <label for="toggle">&#9776;</label>
+        <section class="topmenu">
+            <a href="tickets.html" class="contrast">Buy Tickets!</a>
+            <a href="index.html#shop">Shop</a>
+            <a href="#"><span class="icon-phone"></span> <span class="icon-mail4"></span> <span class="icon-hangouts"></span></a>
+        </section>
+    </nav>
+    <header>
+        <picture>
+            <source media="(min-width: 80rem)" srcset="images/samurai-band-1920.jpg">
+            <source media="(min-width: 48rem)" srcset="images/samurai-band-1280.jpg">
+            <source media="(min-width: 37.5rem)" srcset="images/samurai-band-800.jpg">
+            <source media="(min-width: 20rem)" srcset="images/samurai-band-600.jpg">
+            <img src="images/samurai-band-1280.jpg" alt="Að komast yfir hindranir og móta framtíðina.">
+        </picture>
+    </header>
+    <main>
+
+        <article class="about-article container">
+            <div class="about-wrapper">
+                <div class="about-text">
+                    <h2>About the band</h2>
+                    <p>
+                        Samurai emerged from the gritty nightlife of Night City in the early 2000s and quickly became one of the most electrifying rock acts of their era. From backstreet clubs to international arenas, they captivated audiences with a blend of raw energy, provocative lyrics, and genre-defying sound. Their music fused traditional rock with bold electronic influences and became a powerful anthem for a generation seeking authenticity and rebellion against the norms.
+                    </p>
+                    <p>
+                        Formed by charismatic frontmen Johnny Silverhand and Kerry Eurodyne, though the name Samurai was coined by Nancy Hartley, Samurai's breakthrough came when their debut single “Blistering Love” rocketed to the top of the charts just weeks after signing with Universal Records. Their follow-up albums showcased both explosive power chords and reflective songwriting that resonated with millions of fans worldwide. Over a decade of touring, Samurai built a legendary reputation for unforgettable live performances and unwavering fan devotion.
+                    </p>
+                    <p>
+                        Although the band members eventually pursued separate paths, their influence on modern rock endured. With a legacy of innovation and defiance, Samurai's music continues to inspire both longtime followers and new listeners alike. Their enduring impact on the rock scene remains a testament to their vision and passion.
+                    </p>
+                    <p>
+                        Now, after decades apart, Samurai is reuniting for a single explosive show in Night City. This one-night-only event promises to be an unforgettable experience filled with music, memories, and mayhem. Fans will have the chance to witness the legendary band live once again and celebrate their enduring legacy.
+                    </p>
+                    <p>
+                        Samurai's lineup features Johnny Silverhand on vocals and lead/rhythm guitar, delivering the raw, charismatic energy that became the band's signature. Alongside him, Kerry Eurodyne provides both vocals and guitar, blending technical precision with a commanding stage presence. Nancy Hartley shapes the band's distinctive sound on keyboards, adding melodic depth and texture to their tracks. Holding the rhythm together, Denny drives the band's dynamic percussion, while Henry anchores the groove with his powerful bass lines. Together, these five musicians forge a sound that's simultaneously explosive and intricately layered, making Samurai a force to be reckoned with in the rock scene.
+                    </p>
+                </div>
+
+            </div>
+        </article>
+
+        <div class="adstod-modal">
+            <input type="checkbox" id="adstod">
+            <button class="adstod-takki" for="adstod" data-target="modal2" onclick="toggleModal(event)"><span class="icon-bubbles3"></span></button>
+            <dialog id="modal2">
+                <article class="adstod-menu">
+                    <header>
+                        <button onclick="toggleModal(event)" aria-label="Close" rel="prev" data-target="modal2"></button>
+                        <p>Aðstoð</p>
+                    </header>
+                    <div class="adstod-form">
+                        <label>
+                            Skilaboð:
+                            <textarea name="message" rows="4" required placeholder="Skrifaðu skilaboðin þín hér..."></textarea>
+                        </label>
+
+                        <label>
+                            Nafn:
+                            <input type="text" name="name" required placeholder="Name">
+                        </label>
+
+                        <label>
+                            Netfang:
+                            <input type="email" name="email" required placeholder="Email">
+                        </label>
+
+                        <footer>
+                            <input type="submit" value="Senda"/>
+                        </footer>
+                    </div>
+                </article>
+            </dialog>
+        </div>
+    </main>
+    <footer class="container footer-bg">
+        <div class="footer-grid">
+            <div class="footer-left">
+                <h4>Navigation</h4>
+                <nav class="footer-nav">
+                    <a href="tickets.html">Buy Tickets!</a>
+                    <a href="index.html#shop">Shop</a>
+                </nav>
+            </div>
+
+            <div class="footer-center">
+                <a href="#top" class="footer-logo">
+                    <img src="images/samurai-logo-white.svg" alt="Samurai Logo">
+                </a>
+            </div>
+
+            <div class="footer-right">
+                <h4>Contact Us</h4>
+                <div class="footer-contact">
+                    <a href="#"><span class="icon-phone"></span></a>
+                    <a href="#"><span class="icon-mail4"></span></a>
+                    <a href="#"><span class="icon-hangouts"></span></a>
+                </div>
+            </div>
+        </div>
+        <p>&copy; 2025 Samurai — VEFÞ2VH05B — MOH</p>
+    </footer>
+    <script src="modal.js"></script>
+</body>
+</html>

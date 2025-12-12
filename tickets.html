@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samurai</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/pico.cyberpunk.css">
+    <link rel="stylesheet" href="css/cyberpunk.theme.css">
+    <link rel="stylesheet" href="css/topnav.css">
+    <link rel="stylesheet" href="css/tickets.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/adstod.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+    <nav class="container topnav">
+        <!-- Why is the text for this suddenly smaller... -->
+        <section id="top" class="title">
+            <h1><a href="index.html"><span class="icon-samurai-logo-no_text"></span>Samurai</a></h1>
+        </section>
+        <input type="checkbox" id="toggle">
+        <label for="toggle">&#9776;</label>
+        <section class="topmenu">
+            <a href="index.html#shop">Shop</a>
+            <a href="about.html">About Samurai</a>
+            <a href="#"><span class="icon-phone"></span> <span class="icon-mail4"></span> <span class="icon-hangouts"></span></a>
+        </section>
+    </nav>
+    <main>
+        <section class="container">
+            <article>
+                <h2>Samurai — One Night Only!</h2>
+                <p>
+                    After decades apart, Samurai is returning for one explosive reunion show you won't want to miss. On a sun-soaked evening in the summer of 2077, the original members are coming back together for a one-night-only performance at the legendary Red Dirt bar in Night City — the same gritty stage where they played their very first gig so many years ago. This intimate venue may have grown worn around the edges, but tonight it will shine once more with the raw energy of Samurai's thunderous chrome rock, unforgettable riffs, and timeless anthems that defined a generation.
+                </p>
+                <h3>Ticket Types</h3>
+                <ul>
+                    <li>
+                        <strong>Regular Ticket</strong> — Perfect for any Samurai enthusiast! This ticket gets you general admission to the show, 
+                        access to live music, and a chance to soak up the atmosphere with old friends and fellow fans.
+                    </li>
+                    <li>
+                        <strong>VIP Ticket</strong> — Step it up with priority entry, a special commemorative concert wristband, and access to a 
+                        <em>pre-show listening lounge</em> where you can hear rare Samurai tracks and see memorabilia before the main event.
+                    </li>
+                    <li>
+                        <strong>Premium Ticket</strong> — The ultimate way to experience this reunion. Premium tickets include all VIP perks 
+                        plus <em>front-row standing area access</em> and a Samurai souvenir pack with limited-edition posters, a tour booklet, 
+                        and a collectible ticket stub designed to celebrate this historic performance.
+                    </li>
+                </ul>
+                <h3>VIP Raffle — Backstage Passes & Exclusive Merch!</h3>
+                <p>
+                    Sign up for the <strong>VIP raffle</strong> for a chance to score some truly unforgettable perks! In addition to your ticket purchase, 
+                    entering the raffle puts your name in the pool for:
+                </p>
+                <ul>
+                    <li><strong>Backstage passes</strong> — Get up close with the band!</li>
+                    <li><strong>Exclusive Samurai merch</strong> — Limited-edition items you won't find anywhere else.</li>
+                    <li><strong>Autographed memorabilia</strong> — From posters to signed setlists, these are keepsakes for life.</li>
+                </ul>
+                <p>
+                    Only a lucky few fans will be selected to win, so make sure to enter — this could be your chance to meet the legends behind the music 
+                    and walk away with pieces of rock history.
+                </p>
+            </article>
+
+            <article>
+                <h4>Buy Tickets</h4>
+                <form>
+                <fieldset>
+                    <legend>Please fill out the form</legend>
+
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required placeholder="Name">
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="Email">
+
+                    <label for="tickets-quantity">Number of Tickets:</label>
+                    <input type="number" id="tickets-quantity" name="tickets-quantity" min="1" max="5" required>
+
+                    <label for="ticket-type">Ticket Type:</label>
+                    <select id="ticket-type" name="ticket-type" required>
+                        <option value="">Select Ticket Type</option>
+                        <option value="standard">Standard</option>
+                        <option value="vip">VIP</option>
+                        <option value="premium">Premium</option>
+                    </select>
+
+                    <label>
+                        <input type="checkbox" id="raffle" name="raffle" value="yes">
+                        Sign me up for the VIP Raffle
+                    </label>
+
+                    <button type="submit" class="send-form" onclick="window.location.href='index.html'">Confirm Purchase</button>
+                </fieldset>
+                </form>
+            </article>
+        </section>
+
+        <div class="adstod-modal">
+            <input type="checkbox" id="adstod">
+            <button class="adstod-takki" for="adstod" data-target="modal2" onclick="toggleModal(event)"><span class="icon-bubbles3"></span></button>
+            <dialog id="modal2">
+                <article class="adstod-menu">
+                    <header>
+                        <button onclick="toggleModal(event)" aria-label="Close" rel="prev" data-target="modal2"></button>
+                        <p>Aðstoð</p>
+                    </header>
+                    <div class="adstod-form">
+                        <label>
+                            Skilaboð:
+                            <textarea name="message" rows="4" required placeholder="Skrifaðu skilaboðin þín hér..."></textarea>
+                        </label>
+
+                        <label>
+                            Nafn:
+                            <input type="text" name="name" required placeholder="Name">
+                        </label>
+
+                        <label>
+                            Netfang:
+                            <input type="email" name="email" required placeholder="Email">
+                        </label>
+
+                        <footer>
+                            <input type="submit" value="Senda"/>
+                        </footer>
+                    </div>
+                </article>
+            </dialog>
+        </div>
+    </main>
+    <footer class="container footer-bg">
+        <div class="footer-grid">
+            <div class="footer-left">
+                <h4>Navigation</h4>
+                <nav class="footer-nav">
+                    <a href="index.html#shop">Shop</a>
+                    <a href="about.html">About Samurai</a>
+                </nav>
+            </div>
+
+            <div class="footer-center">
+                <a href="#top" class="footer-logo">
+                    <img src="images/samurai-logo-white.svg" alt="Samurai Logo">
+                </a>
+            </div>
+
+            <div class="footer-right">
+                <h4>Contact Us</h4>
+                <div class="footer-contact">
+                    <a href="#"><span class="icon-phone"></span></a>
+                    <a href="#"><span class="icon-mail4"></span></a>
+                    <a href="#"><span class="icon-hangouts"></span></a>
+                </div>
+            </div>
+        </div>
+        <p>&copy; 2025 Samurai — VEFÞ2VH05B — MOH</p>
+    </footer>
+    <script src="modal.js"></script>
+</body>
+</html>

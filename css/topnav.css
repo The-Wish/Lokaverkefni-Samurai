@@ -1,0 +1,115 @@
+/* Topnav litir */
+
+:root {
+    --topnav-primary: #db6187;
+    --topnav-primary-hover: #c5003c !important;
+    --topnav-primary-background: rgba(8, 9, 10, 0.9);
+}
+
+@media only screen and (prefers-color-scheme: dark) {
+    :root {
+        --topnav-primary: #db6187;
+        --topnav-primary-hover: #fff;
+        --topnav-primary-background: rgba(8, 9, 10, 0.9);
+    }
+
+}
+
+/* Efnisyfirlit í fellilista */
+
+#toggle {
+    display: none;
+}
+
+.title h1 {
+    margin: 1.5rem 0 0 0;
+    padding-right: 3rem;
+}
+
+.title a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.topnav label {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    padding: 0 .3rem;
+    font-size: 1.5rem;
+    border: 1 px solid var(--topnav-primary);
+    border-radius: .2rem;
+    color: var(--topnav-primary);
+    background-color: var(--topnav-primary-background);
+    z-index: 1000;
+}
+
+.topnav label:hover {
+    color: var(--topnav-primary-hover);
+}
+
+.topmenu {
+    display: flex;
+    flex-flow: column;
+    margin: 0;
+    position: fixed;
+    width: 90%;
+    top: 4.5rem;
+    right: -60rem;
+    z-index: 1000;
+    background-color: var(--topnav-primary-background);
+    transition: all .3s ease;
+    max-width: 15rem;
+}
+
+.topmenu a {
+    display: block;
+    width: 100%;
+    padding: 2rem 0 1rem 0;
+    text-align: center;
+    text-decoration: none;
+    color: var(--topnav-primary);
+    border-bottom: 1px solid var(--topnav-primary);
+}
+
+.topmenu a:hover {
+    color: var(--topnav-primary-hover);
+    animation: pulse 2s;
+}
+
+/* Doesn't work for some reason ;-; */
+.nav-logo:hover {
+    animation: heartBeat 2s;
+}
+
+/* Modal */
+.popup header {
+    padding-bottom: 1.5rem;
+}
+
+/* Toggle dæmið */
+#toggle:checked ~ .topmenu {
+    right: 1rem;
+    transition: all .3s ease;
+}
+
+/* Viðmið 60rem */
+@media screen and (min-width: 60rem) {
+    .topnav label {
+        display: none;
+    }
+
+    .topmenu {
+        position: relative;
+        flex-flow: row;
+        top: 0;
+        right: 0;
+        transition: none;
+        background-color: transparent;
+        max-width: none;
+    }
+
+    .topmenu a {
+        border: 0;
+    }
+}
